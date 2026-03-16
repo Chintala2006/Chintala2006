@@ -1,16 +1,16 @@
-## Hi there 👋
+# Durga Chintala
 
-<!--
-**Chintala2006/Chintala2006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst with experience in Python, SQL, and Machine Learning.
 
-Here are some ideas to get you started:
+## Skills
+Python
+SQL
+Pandas
+NumPy
+Matplotlib
+Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+Stock Market Prediction using Machine Learning
+https://github.com/Chintala2006/Stock-market-prediction-ML
