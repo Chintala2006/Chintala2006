@@ -1,6 +1,6 @@
 # Durga Chintala
 
-Aspiring Data Analyst with experience in Python, SQL, and Machine Learning.
+Data Analyst with experience in Python, SQL, and Machine Learning.
 
 ## Skills
 Python
